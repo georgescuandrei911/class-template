@@ -242,3 +242,32 @@ int write(double time, const celestial_object& A, ostream& output)
     return 0;
 }
 
+CorpCeresc::CorpCeresc(double m, double px, double py) {
+    masa = m;
+    x = px;
+    y = py;
+}
+
+void CorpCeresc::muta(double dx, double dy) {
+    x += dx;
+    y += dy;
+}
+
+void CorpCeresc::afisare() const {
+    cout << "Masa: " << masa << '\n';
+    cout << "Pozitie: " << x << ", " << y << '\n';
+}
+
+Stea::Stea(double m, double px, double py, double t)
+    : CorpCeresc(m, px, py) {
+    temperatura = t;
+}
+
+void Stea::afisare() const {
+    cout << "Sunt o stea\n";
+
+    CorpCeresc::afisare();
+
+    cout << "Temperatura: " << temperatura << " K\n";
+}
+

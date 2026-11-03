@@ -119,3 +119,27 @@ void update_position(celestial_object& object, double time_step);
 double total_energy(const celestial_object* objects, int count);
 
 int write(double time, const celestial_object& A, ostream& output);
+
+class CorpCeresc {
+protected:
+    double masa;
+    double x, y;
+
+public:
+    CorpCeresc(double m, double px, double py);
+
+    void muta(double dx, double dy);
+    virtual void afisare() const;
+
+    virtual ~CorpCeresc() = default;
+};
+
+class Stea : public CorpCeresc {
+private:
+    double temperatura;
+
+public:
+    Stea(double m, double px, double py, double t);
+
+    void afisare() const override;
+};

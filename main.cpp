@@ -175,5 +175,21 @@ int main()
 
     std::cout << "max energy error: " << max_error << endl;
 
+    CorpCeresc corp(100, 0, 0);
+    Stea soare(1000, 10, 20, 5800);
+
+    // Functie mostenita din CorpCeresc.
+    soare.muta(5, 0);
+
+    CorpCeresc* obiecte[2] = { &corp, &soare };
+
+    for (int i = 0; i < 2; i++) {
+        // virtual: se alege implementarea dupa obiect.
+        obiecte[i]->afisare();
+        std::cout << '\n';
+    }
+
     return 1;
+
+
 }
