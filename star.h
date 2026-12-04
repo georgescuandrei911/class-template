@@ -143,3 +143,54 @@ public:
 
     void afisare() const override;
 };
+
+
+//cmovieh
+/*
+
+//cmovieh
+virtual ~CMovie();
+
+virtual void print(std::ostream& out) const;
+
+//cmovie.cpp
+void CMovie::print(std::ostream& out) const
+{
+    out << mTitle << " : " << mReview;
+}
+
+std::ostream& operator<<(std::ostream& out, const CMovie& aMovie)
+{
+    aMovie.print(out);
+    return out;
+}
+
+//cseries.h
+void print(std::ostream& out) const override;
+
+//cseries.cpp
+void CSeries::print(std::ostream& out) const
+{
+    CMovie::print(out);
+
+    out << '\n' << "Episodes: " << mEpisodeCount;
+
+    for (int i = 0; i < mEpisodeCount; i++)
+    {
+        out << '\n' << "  " << i + 1 << ". " << mEpisodes[i];
+    }
+}
+
+std::ostream& operator<<(std::ostream& out, const CSeries& aSeries)
+{
+    aSeries.print(out);
+    return out;
+}
+
+//main
+
+mediaItems
+
+
+*/
+
