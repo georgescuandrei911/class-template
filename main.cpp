@@ -8,7 +8,6 @@
 int main()
 {
     const char* output = "simulation.bin";
-    
     const char* input = "input.txt";
 
     ifstream in(input);
