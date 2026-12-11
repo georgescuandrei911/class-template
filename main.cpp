@@ -193,3 +193,34 @@ int main()
 
 
 }
+
+/*#include "CMovieRepository.h"
+
+#include <exception>
+#include <fstream>
+#include <iostream>
+
+int main()
+{
+    CMovieRepository repository;
+
+    try
+    {
+        repository.readFromFile("lab11_ex1.csv");
+    }
+    catch (const std::exception& e)
+    {
+        std::cerr << e.what() << '\n';
+        return 1;
+    }
+
+    std::ofstream outFile("lab11_ex1.out");
+
+    for (int i = 0; i < repository.getMoviesCount(); i++)
+    {
+        outFile << *repository.getMovie(i) << '\n';
+    }
+
+    return 0;
+}
+*/
