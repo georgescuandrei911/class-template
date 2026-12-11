@@ -4,6 +4,7 @@
 
 #include <iomanip>
 
+
 int main()
 {
     const char* output = "simulation.bin";
